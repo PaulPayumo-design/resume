@@ -1,14 +1,11 @@
 import './App.css';
 import React from 'react';
 
-// Main profile summary/description component
 const Description = () => (
   <div className="description">
     <p>Experienced IT undergraduate with foundational knowledge in programming, web development, and database management. Gained hands-on experience with Django, React, Vite, and SQL through academic projects and coursework. While not yet highly proficient in coding, I am eager to strengthen my skills, learn new technologies, and grow through collaboration and practical experience. Motivated to contribute to real-world projects while continuously improving my technical abilities.</p>
   </div>
 );
-
-// Left Panel Components
 const NameAndPic = ({ name, title, photo }) => (
   <div className="name-and-pic">
     <img src={photo} alt={name} className="profile-pic" />
@@ -42,7 +39,6 @@ const Skills = ({ skillsList }) => (
   </div>
 );
 
-// Reusable component for education entry
 const EducationEntry = ({ degree, institution, dates }) => (
   <div className="education-container">
     <div className="education-left-spacer"></div>
@@ -68,7 +64,6 @@ const Education = ({ educationHistory }) => (
   </div>
 );
 
-// Reusable component for a job entry
 const ExperienceItem = ({ year, title, company, responsibilities }) => (
   <div className="experience-item">
     <div className="experience-year">{year}</div>
@@ -103,18 +98,17 @@ const Experience = ({ jobHistory }) => (
   </div>
 );
 
-// Main App component with all the data
 function App() {
   const profile = {
     name: "Paul Payumo",
     title: "Director of Development Operations",
-    photo: "paul.png.jpg", // Make sure to place your photo in the public folder
+    photo: "paul.png.jpg", 
   };
 
   const contactInfo = {
     address: "San Simon",
     phone: "+639459657229",
-    email: "payumojustine43@gmail.com",
+    email: "jpspayumo.student@ua.edu.ph",
   };
 
   const skillsList = [
@@ -158,7 +152,7 @@ function App() {
       ],
     },
     {
-      year: "2023- Current",
+      year: "2023 - Current",
       title: "Future IT Professional",
       company: "University of the Assumption",
       responsibilities: [
